@@ -42,3 +42,16 @@ A simple ESP32 project simulating traffic lights, with user of timers, interrupt
 An ESP32 project, using encoder, buzzer and servo. Simulating the work of safe. 
 </p>
 
+<h3><b>Mini Project 4.</b> Wether station + logger. </h3>
+
+[[view source](MiniProject_4/mainr/main.c)]
+
+<p>
+A small data logger built on ESP-IDF. It measures temperature, humidity and pressure, shows them on an OLED display together with the current time, and keeps a timestamped history in RAM. The whole device is controlled with a single rotary encoder, and a UART console lets you read data and configure the clock from a PC.
+</p>
+
+<p align="left">
+  <img src="images/project4_1.jpg" width="20%">
+  <img src="images/project4_2.jpg" width="20%">
+</p>
+
